@@ -25,6 +25,10 @@ For any questions on using the MCP Server, please join our [Discord](https://dis
   <img width="380" height="200" src="https://glama.ai/mcp/servers/fscrivteod/badge" alt="graphlit-mcp-server MCP server" />
 </a>
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/graphlit-mcp-server).
+
 ## Tools
 
 ### Retrieval
