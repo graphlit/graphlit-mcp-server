@@ -292,6 +292,36 @@ Your mcp.json file should be configured similar to:
 }
 ```
 
+### Installing via Kiro
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=graphlit-mcp-server&config=%7B%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22-y%22%2C%22graphlit-mcp-server%22%5D%2C%22env%22%3A%7B%22GRAPHLIT_ORGANIZATION_ID%22%3A%22your-organization-id%22%2C%22GRAPHLIT_ENVIRONMENT_ID%22%3A%22your-environment-id%22%2C%22GRAPHLIT_JWT_SECRET%22%3A%22your-jwt-secret%22%7D%7D)
+
+To install graphlit-mcp-server in Kiro, Kiro should use NPX:
+
+```bash
+npx -y graphlit-mcp-server
+```
+
+Your `.kiro/settings/mcp.json` file should be configured similar to:
+
+```json
+{
+  "mcpServers": {
+    "graphlit-mcp-server": {
+      "command": "npx",
+      "args": ["-y", "graphlit-mcp-server"],
+      "env": {
+        "GRAPHLIT_ORGANIZATION_ID": "your-organization-id",
+        "GRAPHLIT_ENVIRONMENT_ID": "your-environment-id",
+        "GRAPHLIT_JWT_SECRET": "your-jwt-secret"
+      }
+    }
+  }
+}
+```
+
+For more information, see the [Kiro MCP documentation](https://kiro.dev/docs/mcp/).
+
 ### Installing via Smithery
 
 To install graphlit-mcp-server for Claude Desktop automatically via [Smithery](https://smithery.ai/server/@graphlit/graphlit-mcp-server):
